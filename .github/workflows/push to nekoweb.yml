@@ -10,5 +10,9 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v2
 
-      - name: Run Bash script
-        run: bash push-to-nekoweb.sh
+      
+ 
+      - shell: bash
+        env:
+          PASSWORD: ${{ secrets.nekoweb-password }}
+        run: ./push-to-nekoweb.sh
