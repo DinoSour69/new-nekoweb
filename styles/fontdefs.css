@@ -1,0 +1,35 @@
+@font-face {
+    font-family:"Black Wolf";
+    src:url("../fonts/BlackWolf.ttf");
+}
+@font-face {
+    font-family:"Aurora Pro";
+    src:url("../fonts/AURORA-PRO.otf");
+}
+@font-face {
+    font-family:"Lower Resolution";
+    src:url("../fonts/LowerResolution.ttf");
+}
+@font-face {
+    font-family:"Comic Helvetic";
+    src:url("../fonts/comic_helvetic/ComicHelvetic_Medium.otf");
+}
+@font-face {
+    font-family:"Comic Helvetic";
+    src:url("../fonts/comic_helvetic/ComicHelvetic_Heavy.otf");
+    font-weight:bold;
+}
+@font-face {
+    font-family:"Rough Typewriter";
+    src:url("../fonts/rough_typewriter/rough_typewriter.otf");
+}
+@font-face {
+    font-family:"Rough Typewriter";
+    src:url("../fonts/rough_typewriter/rough_typewriter-bld-itl.otf");
+    font-weight:bold;
+}
+@font-face {
+    font-family:"Rough Typewriter";
+    src:url("../fonts/rough_typewriter/rough_typewriter-itl.otf");
+    font-style:italic;
+}

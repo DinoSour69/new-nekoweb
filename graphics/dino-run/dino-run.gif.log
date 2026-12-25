@@ -1,0 +1,21 @@
+/etc/profiles/per-user/dinosour/bin/ffmpeg -hide_banner -y -y -r 10 -start_number 0 -start_number_range 1 -i /home/dinosour/html-shenanigans/assets/graphics/dino-run/frame%04d.png -i /home/dinosour/html-shenanigans/assets/graphics/dino-run/KritaTempPalettegen_%06d.png -lavfi [0:v][1:v]paletteuse=dither=sierra2_4a:diff_mode=none -f gif -loop 0 -gifflags +transdiff /home/dinosour/html-shenanigans/assets/graphics/dino-run/dino-run.gif
+=====================================================
+Input #0, image2, from '/home/dinosour/html-shenanigans/assets/graphics/dino-run/frame%04d.png':
+  Duration: 00:00:00.72, start: 0.000000, bitrate: N/A
+  Stream #0:0: Video: png, rgba(pc, gbr/unknown/unknown), 186x135 [SAR 2834:2834 DAR 62:45], 25 fps, 25 tbr, 25 tbn
+Input #1, image2, from '/home/dinosour/html-shenanigans/assets/graphics/dino-run/KritaTempPalettegen_%06d.png':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: N/A
+  Stream #1:0: Video: png, rgba(pc, gbr/unknown/unknown), 16x16 [SAR 1:1 DAR 1:1], 25 fps, 25 tbr, 25 tbn
+Stream mapping:
+  Stream #0:0 (png) -> paletteuse
+  Stream #1:0 (png) -> paletteuse
+  paletteuse:default -> Stream #0:0 (gif)
+Press [q] to stop, [?] for help
+Output #0, gif, to '/home/dinosour/html-shenanigans/assets/graphics/dino-run/dino-run.gif':
+  Metadata:
+    encoder         : Lavf63.1.102
+  Stream #0:0: Video: gif, pal8(pc, gbr/unknown/unknown, progressive), 186x135 [SAR 1:1 DAR 62:45], q=2-31, 200 kb/s, 10 fps, 100 tbn
+    Metadata:
+      encoder         : Lavc63.1.102 gif
+[out#0/gif @ 0x6116257e7380] video:48KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.040915%
+frame=   18 fps=0.0 q=-0.0 Lsize=      48KiB time=00:00:01.80 bitrate= 217.3kbits/s speed= 112x elapsed=0:00:00.01    
