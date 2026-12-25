@@ -14,5 +14,5 @@ jobs:
  
       - shell: bash
         env:
-          PASSWORD: ${{ secrets.nekoweb-password }}
+          PASSWORD: ${{ secrets.NEKOWEB_PASSWORD }}
         run: ./push-to-nekoweb.sh
