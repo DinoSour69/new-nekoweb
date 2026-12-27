@@ -95,12 +95,6 @@ body {
 
 }
 
-.header {
-    height:auto;
-}
-
-/* ^^^ find way to remove this */
-
 .tinyShow {
     display:none !important;
 }
