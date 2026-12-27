@@ -6,12 +6,12 @@
 
 .sectionR {
     grid-column:2 / 3;
-    min-width:125px;
+    min-width:0px;
 }
 
 .sectionL {
     grid-column:1 / 2;
-    min-width:125px;
+    min-width:0px;
 }
 
 .sideL {

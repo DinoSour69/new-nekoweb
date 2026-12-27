@@ -1,16 +1,22 @@
 * {
+
     box-sizing: border-box;
+
 }
 
 body {
+
     font-family:"Comic Helvetic", "Comic Sans MS", sans-serif;
     background-image:url(../graphics/pplstar.gif);
     text-align:center;
     margin:0;
     color:#fff;
+    line-height:1.1;
+
 }
 
 #grid {
+
     display:grid;
     grid:auto / 25% 25% 25% 25%;
     place-items:center center;
@@ -22,12 +28,16 @@ body {
     position:absolute;
     left:0;right:0;top:0;
     margin:auto;
+
 } div, iframe {
+
     visibility:visible;
     position:relative;
     align-content:center;
     grid-column:2 / 4;
+
 } div {
+
     width:100%;
     min-height:40px;
     min-width:500px;
@@ -35,18 +45,64 @@ body {
     border:solid 2px #fff;
     margin-bottom:5px;
     padding:5px;
+    font-size:1.75em;
+
+} h1,h2,h3,h4,h5,h6 {
+
+    font-family:"Aurora Pro";
+    margin:0;
+
 } img {
+
     position:absolute;
     top:0;
     bottom:0;
     margin:auto;
+
 }
 
-h1 {
-    font-family:"Aurora Pro";
-    font-size:75px;
+#grid p {
     margin:0;
+    font-size:.4em;
 }
+
+/*
+
+h1 {
+    font-size:4em;
+}
+
+}
+
+h2 {
+    font-size:3em;
+}
+
+}
+
+h3 {
+    font-size:2.34em;
+}
+
+}
+
+h4 {
+    font-size:2em;
+}
+
+}
+
+h5 {
+    font-size:1.66em;
+}
+
+}
+
+h6 {
+    font-size:1.34em;
+}
+
+*/
 
 .header {
     height:150px;
@@ -97,7 +153,9 @@ h1 {
     min-width:0;
 }
 
-
+.invis {
+    border:none; background:none;
+}
 
 
 
