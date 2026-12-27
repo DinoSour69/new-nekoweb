@@ -3,10 +3,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles/fontdefs.css">
     <link rel="stylesheet" href="styles/default.css">
-    <!-- TODO: new stylesheet for lessthan 500px -->
     <link rel="stylesheet" href="styles/medium.css" media="screen and (max-width: 1210px)">
+    <link rel="stylesheet" href="styles/tiny.css" media="screen and (max-width: 500px)">
     <title>Responsive-ish Layout</title>
     <link rel="icon" href="graphics/zilla2.gif" type="image/gif">
+
 
 </head>
 <html>
@@ -17,13 +18,13 @@
 
             <div class="header">
 
-                <img src="graphics/biohazard/biohazard.gif" class="alignL makefit">
+                <img src="graphics/biohazard/biohazard.gif" class="alignL makefit tinyHide">
 
                 <h1>
                     hi
                 </h1>
 
-                <img src="graphics/dino-run/dino-run.gif" class="alignR makefit">
+                <img src="graphics/dino-run/dino-run.gif" class="alignR makefit tinyHide">
 
             </div>
 
@@ -53,7 +54,8 @@
                 <iframe src="https://evil-ads.jased.xyz/160x601/" width="164" height="605"></iframe>
 
             </div>
-            <!-- can also use 300x321 -->
+
+            <iframe class="tinyShow" src="https://evil-ads.jased.xyz/300x231/" width="300" height="321"></iframe>
 
             <div style="min-width:0; grid-row:2 / 6" class="invis sideR">
                     <iframe src="https://ezrakruger.cc/adbank/frame?cat=games&lang=en%2Cnone&size=160x600&mode=timer&every=15" width="160" height="600" frameborder="0" scrolling="no" title="banner"></iframe>
@@ -81,12 +83,13 @@
 
             </div>
 
-
             <div class="sectionL"><p>i go on de left</p></div>
 
-            <div class="sectionR"><p>i go on de right</p></div>
+            <div class="sectionR" id="squeak"><p>i go on de right</p></div>
 
-            <iframe src="https://john.citrons.xyz/embed?ref=dinosour.nekoweb.org" style="margin-left:auto;display:block;margin-right:auto;max-width:736px;width:100%;height:98px;border:none;"></iframe>
+            <iframe class="tinyShow" src="https://ezrakruger.cc/adbank/frame?cat=games&lang=en%2Cnone&size=300x250&mode=timer&every=15" width="300" height="250" frameborder="0" scrolling="no" title="banner"></iframe>
+
+            <iframe class="tinyHide" src="https://john.citrons.xyz/embed?ref=dinosour.nekoweb.org" style="margin-left:auto;display:block;margin-right:auto;max-width:736px;width:100%;height:98px;border:none;"></iframe>
 
         </div>
     </body>

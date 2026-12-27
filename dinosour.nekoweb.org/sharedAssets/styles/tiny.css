@@ -1,0 +1,28 @@
+#grid {
+    width:90%
+}
+
+div {
+    min-width:0;
+    font-size:1.4em;
+}
+
+#grid p {
+    font-size:.7em;
+}
+
+#squeak p {
+    font-size:.6em;
+}
+
+.tinyHide {
+    display:none !important;
+}
+
+.tinyShow {
+    display: block !important;
+}
+
+.sectionL, .sectionR {
+    min-width:0;
+}
