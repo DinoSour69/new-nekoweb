@@ -1,0 +1,21 @@
+/etc/profiles/per-user/dinosour/bin/ffmpeg -hide_banner -y -y -r 10 -start_number 0 -start_number_range 1 -i /home/dinosour/html-shenanigans/dinosour.nekoweb.org/Pages/gridtest/graphics/gemstone2/frame%04d.png -i /home/dinosour/html-shenanigans/dinosour.nekoweb.org/Pages/gridtest/graphics/gemstone2/KritaTempPalettegen_%06d.png -lavfi scale=w=48:h=48:flags=bicubic[0:v];[0:v][1:v]paletteuse=dither=sierra2_4a:diff_mode=none -f gif -loop 0 -gifflags +transdiff /home/dinosour/html-shenanigans/dinosour.nekoweb.org/Pages/gridtest/graphics/gemstone2/gemstone2.gif
+=====================================================
+Input #0, image2, from '/home/dinosour/html-shenanigans/dinosour.nekoweb.org/Pages/gridtest/graphics/gemstone2/frame%04d.png':
+  Duration: 00:00:00.80, start: 0.000000, bitrate: N/A
+  Stream #0:0: Video: png, rgba(pc, gbr/unknown/unknown), 64x64 [SAR 2834:2834 DAR 1:1], 25 fps, 25 tbr, 25 tbn
+Input #1, image2, from '/home/dinosour/html-shenanigans/dinosour.nekoweb.org/Pages/gridtest/graphics/gemstone2/KritaTempPalettegen_%06d.png':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: N/A
+  Stream #1:0: Video: png, rgba(pc, gbr/unknown/unknown), 16x16 [SAR 1:1 DAR 1:1], 25 fps, 25 tbr, 25 tbn
+Stream mapping:
+  Stream #0:0 (png) -> scale:default
+  Stream #1:0 (png) -> paletteuse
+  paletteuse:default -> Stream #0:0 (gif)
+Press [q] to stop, [?] for help
+Output #0, gif, to '/home/dinosour/html-shenanigans/dinosour.nekoweb.org/Pages/gridtest/graphics/gemstone2/gemstone2.gif':
+  Metadata:
+    encoder         : Lavf63.1.102
+  Stream #0:0: Video: gif, pal8(pc, gbr/unknown/unknown, progressive), 48x48 [SAR 1:1 DAR 1:1], q=2-31, 200 kb/s, 10 fps, 100 tbn
+    Metadata:
+      encoder         : Lavc63.1.102 gif
+[out#0/gif @ 0x5ed255763100] video:18KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.106815%
+frame=   20 fps=0.0 q=-0.0 Lsize=      18KiB time=00:00:02.00 bitrate=  75.0kbits/s speed= 127x elapsed=0:00:00.01    

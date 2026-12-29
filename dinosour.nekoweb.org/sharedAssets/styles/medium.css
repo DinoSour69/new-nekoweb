@@ -1,7 +1,11 @@
 .sideL {
-    display:none;
+    display:none !important;
 }
 
 .sideR {
-    display:none;
+    display:none !important;
+}
+
+.medHide {
+    display:none !important;
 }

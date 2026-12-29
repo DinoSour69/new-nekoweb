@@ -7,6 +7,10 @@ I should probably state that I don't fully own all of the content hosted here, s
 
 # that being said...
 
-i *did* write every html & css file. this site has been fun to work on so far because i think i actually figured out how to do it right this time. view this website on different size screens!! and if it's busted open an is sue! :) thanks
+i *did* write every html & css file. this site has been fun to work on so far because i think i actually figured out how to do it right this time. view this website on different size screens!! and if it's busted open an issue! :) thanks
 
  __x3 xoxox <3333__
+
+ # TODO:
+ 
+ [ ]: compile list of every single platform i have an account on

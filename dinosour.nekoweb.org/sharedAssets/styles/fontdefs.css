@@ -33,3 +33,8 @@
     src:url("../fonts/rough_typewriter/rough_typewriter-itl.otf");
     font-style:italic;
 }
+@font-face {
+    font-family:"Cute Dino";
+    src:url("../fonts/Cute-Dino.otf");
+    font-style:italic;
+}
