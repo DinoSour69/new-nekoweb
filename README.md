@@ -13,5 +13,5 @@ i *did* write every html & css file. this site has been fun to work on so far be
 
  # TODO:
  
- [ ]: compile list of every single platform i have an account on
- [ ]: finish the 88x31 marquee
+ - [ ] compile list of every single platform i have an account on
+ - [ ] finish the 88x31 marquee
