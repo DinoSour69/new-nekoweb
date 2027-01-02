@@ -19,19 +19,13 @@ div {
     display:none !important;
 }
 
-/*
-
- adding medHide to this rule as well for a very specific and odd bug that happens on my phone, but only when using Safari.
-
- */
-
-.medHide {
-    opacity:0;
+.medHide {  /*idk why the fuck safari doesn't want to work so now i'm just throwing shit at the wall*/
+    opacity:0 !important;
+    display:none !important;
+    visibility:hidden !important;
 }
 
-.medHide {
-    opacity:0;
-}
+
 
 .tinyShow {
     display: block !important;
