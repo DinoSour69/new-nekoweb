@@ -1,6 +1,8 @@
 name: Bash Script
 on:
   push:
+    branches:
+      - main
 
 jobs:
   bash-script:

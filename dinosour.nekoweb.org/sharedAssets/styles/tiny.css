@@ -15,9 +15,10 @@ div {
     font-size:.6em;
 }
 
-.tinyHide, {
+.tinyHide {
     display:none !important;
 }
+
 /*
 
  adding medHide to this rule as well for a very specific and odd bug that happens on my phone, but only when using Safari.
