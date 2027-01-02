@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - main
+
 jobs:
   bash-script:
     runs-on: ubuntu-latest
